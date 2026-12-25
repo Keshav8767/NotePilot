@@ -8,7 +8,7 @@ LLM_MODEL = "gemma4:e2b-it-qat"
 OLLAMA_BASE_URL = "http://localhost:11434"
 
 # Chunking settings
-CHUNK_SIZE = 150  # words per chunk
+CHUNK_SIZE = 100  # words per chunk
 CHUNK_OVERLAP = 30  # words overlap between chunks
 
 # Retrieval settings
