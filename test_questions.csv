@@ -1,0 +1,21 @@
+question,expected_page
+"What are four main characteristics of object-oriented technology?",1
+"What does navigation mean in a class model?",3
+"What details can an association end specify in UML?",20
+"How is metadata different from ordinary data?",20
+"How are events and transitions related in a state diagram?",21
+"In a Student class with DateOfBirth, Age and AdmissionDate, which attribute can be derived?",27
+"What is signal generalization?",32
+"What are decision and merge nodes used for?",33
+"What is the purpose of fork and join nodes?",33
+"How are concurrent states represented in a UML state diagram?",36
+"When should include, extend and generalization be used between use cases?",42
+"How can an activity diagram show the college admission process from application to confirmation?",40
+"How does an initial system concept differ from an elaborated one?",45
+"Why do we create a domain state model?",46
+"What is meant by performance estimation?",60
+"What is refactoring?",60
+"What is the difference between an initial design and a refactored design?",61
+"What data does an ATM system need to store, and what consistency problems can occur?",65
+"How does treating a behavior as an object make a transaction system easier to extend?",76
+"How do boundary, control and entity objects interact during an ATM cash withdrawal?",77

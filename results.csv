@@ -1,0 +1,4 @@
+chunk_size,num_chunks,top1_accuracy,top3_accuracy,top1_hits,top3_hits,total_questions
+100,364,0.85,1.0,17,20,20
+150,238,0.75,0.95,15,19,20
+250,153,0.7,0.95,14,19,20
